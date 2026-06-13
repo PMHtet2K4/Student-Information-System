@@ -1,0 +1,176 @@
+[26-Feb-2026 08:15:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt_bind_param(): Argument #12 cannot be passed by reference in C:\xampp\htdocs\advanceddb\add_student.php:142
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_student.php on line 142
+[26-Feb-2026 08:18:21 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'wintwah@gmail.com' for key 'Email' in C:\xampp\htdocs\advanceddb\add_student.php:130
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_student.php(130): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_student.php on line 130
+[28-Feb-2026 05:06:41 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 05:07:11 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 05:11:00 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 05:11:35 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 05:13:15 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 05:14:44 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 05:20:19 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:116
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(116): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 116
+[28-Feb-2026 05:27:28 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:113
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(113): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 113
+[28-Feb-2026 05:30:24 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:66
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(66): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 66
+[28-Feb-2026 05:32:10 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:66
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(66): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 66
+[28-Feb-2026 05:35:48 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:77
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(77): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 77
+[28-Feb-2026 05:39:05 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:108
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(108): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 108
+[28-Feb-2026 05:40:45 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:108
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(108): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 108
+[28-Feb-2026 05:42:09 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:108
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(108): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 108
+[28-Feb-2026 05:47:21 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 05:51:26 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:124
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(124): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 124
+[28-Feb-2026 06:08:45 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 06:14:23 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 06:15:56 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:129
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(129): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 129
+[28-Feb-2026 06:17:29 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:129
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(129): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 129
+[28-Feb-2026 06:25:22 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:142
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(142): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 142
+[28-Feb-2026 06:26:41 Europe/Berlin] Array
+(
+    [teacherName] => Daw Thaw Dar Oo
+    [department] => 1
+    [phone] => 09792216971
+    [email] => thaw@gmail.com
+    [address] => myeik
+    [username] => wintwahmay
+    [passwordd] => 12345678
+)
+
+[28-Feb-2026 06:26:41 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:140
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(140): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 140
+[28-Feb-2026 06:30:21 Europe/Berlin] Array
+(
+    [teacherName] => Daw Thaw Dar Oo
+    [department] => 1
+    [phone] => 09792216971
+    [email] => thaw@gmail.com
+    [address] => myeik
+    [username] => wintwahmay
+    [passwordd] => 12345678
+)
+
+[28-Feb-2026 06:30:22 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:140
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(140): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 140
+[28-Feb-2026 06:36:32 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:84
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(84): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 84
+[28-Feb-2026 06:39:46 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:86
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(86): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 86
+[28-Feb-2026 06:40:08 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:86
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(86): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 86
+[28-Feb-2026 06:40:33 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:86
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(86): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 86
+[28-Feb-2026 06:41:31 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:105
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(105): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 105
+[28-Feb-2026 06:45:21 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'Status' in 'field list' in C:\xampp\htdocs\advanceddb\add_teacher.php:105
+Stack trace:
+#0 C:\xampp\htdocs\advanceddb\add_teacher.php(105): mysqli_prepare(Object(mysqli), 'INSERT INTO tea...')
+#1 {main}
+  thrown in C:\xampp\htdocs\advanceddb\add_teacher.php on line 105
